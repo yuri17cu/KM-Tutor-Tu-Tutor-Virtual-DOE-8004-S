@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KM-Tutor | DOE 8004-S | Humboldt International University</title>
+  <link rel="stylesheet" href="https://www.gstatic.com/dialogflow-console/fast/df-messenger/prod/v1/themes/df-messenger-default.css">
+  <script src="https://www.gstatic.com/dialogflow-console/fast/df-messenger/prod/v1/df-messenger.js"></script>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Google Sans', Arial, sans-serif;
+      background: #f0f4ff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    header {
+      background: #1a3a6e;
+      color: white;
+      width: 100%;
+      padding: 16px 32px;
+      text-align: center;
+      position: fixed;
+      top: 0;
+      z-index: 100;
+    }
+    header h1 { font-size: 18px; font-weight: 500; }
+    header p  { font-size: 13px; opacity: 0.8; margin-top: 4px; }
+    main {
+      margin-top: 100px;
+      text-align: center;
+      padding: 40px 24px;
+      max-width: 500px;
+    }
+    .icon { font-size: 56px; margin-bottom: 16px; }
+    main h2 { font-size: 22px; color: #1a3a6e; margin-bottom: 8px; }
+    main p  { font-size: 15px; color: #555; line-height: 1.6; }
+    df-messenger {
+      z-index: 999;
+      position: fixed;
+      --df-messenger-font-color: #000;
+      --df-messenger-font-family: Google Sans;
+      --df-messenger-chat-background: #f3f6fc;
+      --df-messenger-message-user-background: #d3e3fd;
+      --df-messenger-message-bot-background: #fff;
+      bottom: 0;
+      right: 0;
+      top: 72px;
+      width: 380px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🎓 KM-Tutor — DOE 8004-S: Gestión del Conocimiento en la Educación</h1>
+    <p>Humboldt International University | Tutor virtual disponible 24/7</p>
+  </header>
+
+  <main>
+    <div class="icon">💬</div>
+    <h2>Tu tutor virtual está listo</h2>
+    <p>Haz clic en el panel de chat a la derecha para consultar dudas sobre conceptos del curso, actividades, modelos de GC y el Proyecto Final.</p>
+  </main>
+
+  <df-messenger
+    location="us-central1"
+    project-id="resonant-hawk-456818-r1"
+    agent-id="2259800a-0b41-49b1-87bd-8556184f20cc"
+    language-code="es"
+    max-query-length="-1">
+    <df-messenger-chat
+      chat-title="KM-Tutor DOE 8004-S">
+    </df-messenger-chat>
+  </df-messenger>
+
+</body>
+</html>
